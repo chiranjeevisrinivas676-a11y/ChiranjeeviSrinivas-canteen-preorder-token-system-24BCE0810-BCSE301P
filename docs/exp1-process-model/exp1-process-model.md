@@ -5,6 +5,8 @@
 **Experiment:** 1 of 10  
 **Date:** 15 December 2026  
 **Repository:** https://github.com/chiranjeevisrinivas676-a11y/canteen-preorder-token-system  
+**GitHub Project Board:** https://github.com/users/chiranjeevisrinivas676-a11y/projects/2/views/1  
+**GitHub Issues:** https://github.com/chiranjeevisrinivas676-a11y/canteen-preorder-token-system/issues  
 **Git Tag:** `exp1-final`  
 
 ---
