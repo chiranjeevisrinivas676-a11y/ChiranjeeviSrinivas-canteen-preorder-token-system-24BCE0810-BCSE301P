@@ -3,9 +3,9 @@
 **Course:** BCSE301P Software Engineering Lab  
 **Faculty:** Prof. Anil Kumar K, SCOPE, VIT Vellore  
 **Student:** Chiranjeevi Srinivas R (`24BCE0810`)  
-**Repository:** https://github.com/chiranjeevisrinivas676-a11y/canteen-preorder-token-system  
+**Repository:** https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P  
 **Project Board:** https://github.com/users/chiranjeevisrinivas676-a11y/projects/2/views/1  
-**Issues Backlog:** https://github.com/chiranjeevisrinivas676-a11y/canteen-preorder-token-system/issues  
+**Issues Backlog:** https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P/issues  
 
 ## Project Overview
 

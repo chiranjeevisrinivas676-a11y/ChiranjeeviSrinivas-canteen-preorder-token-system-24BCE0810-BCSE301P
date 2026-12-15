@@ -4,9 +4,9 @@
 **Faculty:** Prof. Anil Kumar K, SCOPE, VIT Vellore  
 **Experiment:** 1 of 10  
 **Date:** 15 December 2026  
-**Repository:** https://github.com/chiranjeevisrinivas676-a11y/canteen-preorder-token-system  
+**Repository:** https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P  
 **GitHub Project Board:** https://github.com/users/chiranjeevisrinivas676-a11y/projects/2/views/1  
-**GitHub Issues:** https://github.com/chiranjeevisrinivas676-a11y/canteen-preorder-token-system/issues  
+**GitHub Issues:** https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P/issues  
 **Git Tag:** `exp1-final`  
 
 ---
