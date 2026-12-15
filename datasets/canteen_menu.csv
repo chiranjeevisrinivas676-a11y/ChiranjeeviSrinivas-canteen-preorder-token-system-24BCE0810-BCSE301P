@@ -1,0 +1,16 @@
+item_id,item_name,category,price_inr,prep_time_min,daily_stock,is_available
+MENU-101,Masala Dosa,Breakfast,55,7,80,true
+MENU-102,Idli Vada Combo,Breakfast,40,4,100,true
+MENU-103,Paneer Roll,Snacks,65,8,50,true
+MENU-104,Veg Puff,Snacks,25,2,120,true
+MENU-105,Samosa (2 pcs),Snacks,30,2,150,true
+MENU-106,South Indian Meals,Lunch,85,6,90,true
+MENU-107,Veg Biryani,Lunch,95,8,70,true
+MENU-108,Curd Rice,Lunch,55,3,60,true
+MENU-109,Chicken Fried Rice,Lunch,110,10,55,true
+MENU-110,Chole Bhature,Lunch,75,9,45,true
+MENU-111,Filter Coffee,Beverages,20,3,200,true
+MENU-112,Masala Chai,Beverages,15,2,220,true
+MENU-113,Cold Coffee,Beverages,45,4,80,true
+MENU-114,Fresh Lime Soda,Beverages,30,3,90,true
+MENU-115,Butter Bun,Snacks,35,3,0,false

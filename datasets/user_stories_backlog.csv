@@ -1,0 +1,13 @@
+story_id,title,actor,priority,story_points,status,acceptance_criteria
+US-01,Student login with VIT registration number,Student,High,3,Done,Valid registration number and password authenticates session and rejects invalid credentials
+US-02,Browse live canteen menu by category,Student,High,3,Sprint,Menu lists price prep time and stock availability; sold-out items are disabled
+US-03,Add items to cart with stock check,Student,High,5,Sprint,Cart prevents ordering quantities above daily_stock and updates subtotal dynamically
+US-04,Select pickup time slot before checkout,Student,High,3,Backlog,Only slots with remaining kitchen capacity are selectable for pre-order
+US-05,Simulated payment checkout and callback handling,Student / Payment Gateway,High,5,Backlog,Paid pending and failed states are handled cleanly without issuing tokens on failure
+US-06,Duplicate order guard via idempotency key,Student / System,High,5,Backlog,Repeated checkout click with the same idempotency_key returns existing order instead of double-charging
+US-07,Generate sequential pickup token after payment,System,High,3,Backlog,Confirmed paid order receives a unique non-repeating token number linked to its pickup slot
+US-08,Canteen staff live order queue view,Canteen Staff,High,5,Backlog,Staff dashboard orders active tokens chronologically by pickup slot and placed_at time
+US-09,Update order status from Preparing to Ready,Canteen Staff,Medium,3,Backlog,Status transition validates state order and notifies student screen immediately
+US-10,Verify token and mark order Collected,Canteen Staff,Medium,2,Backlog,Token can only be marked Collected once and moves off active counter display
+US-11,Admin menu item and daily stock management,Administrator,Medium,3,Backlog,Admin can add items edit prices toggle availability and reset daily stock counts
+US-12,Peak-hour demand summary and cancellation refund log,Administrator,Low,3,Backlog,Admin views hourly order counts wait times and cancelled or refunded order totals
