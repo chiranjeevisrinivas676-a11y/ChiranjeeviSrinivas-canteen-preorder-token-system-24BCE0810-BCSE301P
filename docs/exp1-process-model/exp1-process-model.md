@@ -119,7 +119,7 @@ Reasons tied directly to the Canteen Pre-order and Token System:
 
 - **Iteration Length:** **1-week iterations** aligned with the lab schedule across Experiments 1–10.
 - **Ceremonies (Tailored for Individual Work):**
-  - *Weekly Planning (Monday, 20 mins):* Pull 1–2 user stories from the Kanban backlog (`docs/exp1-backlog-user-stories.md`) and define clear acceptance test cases before coding.
+  - *Weekly Planning (Monday, 20 mins):* Pull 1–2 user stories from the Kanban backlog (`docs/exp1-process-model/exp1-backlog-user-stories.md`) and define clear acceptance test cases before coding.
   - *Self-Review & Refactoring Gate (replacing live Pair Programming):* Every task is built on a dedicated branch (`feature/exp*-*`) and passes a structured self-review checklist plus automated tests before merging to `main`.
   - *Weekly Demo & Retrospective Note (Lab Session):* Present working outputs/diagrams to faculty or peers and adjust backlog priorities for the next iteration.
 - **Combining XP with Kanban & Documentation Definition of Done:** To address XP's lower raw score (`3/5`) on formal documentation, the project uses a **GitHub Projects Kanban board** (`Backlog`, `Sprint`, `In progress`, `Review`, `Done`) and requires every experiment's Definition of Done to commit the corresponding architectural/design artefact before tagging `exp*-final`.
@@ -152,7 +152,7 @@ All datasets are validated automatically via `tests/validate_datasets.py` in Git
 ### Tools Used
 
 - **Version Control & Board:** Git `2.56.0`, GitHub Repository & GitHub Projects Kanban board
-- **Spreadsheet & Calculation:** Microsoft Excel / OOXML (`docs/exp1-decision-matrix.xlsx`)
+- **Spreadsheet & Calculation:** Microsoft Excel / OOXML (`docs/exp1-process-model/exp1-decision-matrix.xlsx`)
 - **Documentation & Diagrams:** Visual Studio Code `1.96`, Markdown, draw.io (upcoming experiments)
 - **Verification:** Python `3.12.5` (`tests/validate_datasets.py`), GitHub Actions CI
 

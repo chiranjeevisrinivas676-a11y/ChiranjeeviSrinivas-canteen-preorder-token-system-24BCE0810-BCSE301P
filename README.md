@@ -15,7 +15,7 @@ The Canteen Pre-order and Token System is a web-based ordering and counter queue
 - **Selected Process Model:** **Extreme Programming (XP)** (score `4.55 / 5.00`), tailored with a GitHub Projects Kanban board for backlog flow and explicit documentation checkpoints for Experiments 2–10.
 - **Expected Outcomes:**
   1. Clear comparison of classical, evolutionary, and agile process models from the lab specification.
-  2. Justified selection of Extreme Programming (XP) backed by a weighted scoring matrix in Excel (`docs/exp1-decision-matrix.xlsx`).
+  2. Justified selection of Extreme Programming (XP) backed by a weighted scoring matrix in Excel (`docs/exp1-process-model/exp1-decision-matrix.xlsx`).
   3. Baseline datasets (`datasets/`) and an initial 12-story product backlog ready for iterative implementation.
 
 ## Repository Structure
@@ -30,12 +30,13 @@ canteen-preorder-token-system/
 │   ├── token_queue_log.csv
 │   └── user_stories_backlog.csv
 ├── docs/
-│   ├── exp1-process-model.md
-│   ├── exp1-decision-matrix.xlsx
-│   ├── exp1-backlog-user-stories.md
-│   ├── exp1-lab-record.docx
-│   ├── exp1-lab-record.pdf
-│   ├── screenshots/
+│   ├── exp1-process-model/
+│   │   ├── exp1-process-model.md
+│   │   ├── exp1-decision-matrix.xlsx
+│   │   ├── exp1-backlog-user-stories.md
+│   │   ├── exp1-lab-record.docx
+│   │   ├── exp1-lab-record.pdf
+│   │   └── screenshots/
 │   ├── exp2-wbs/
 │   ├── exp3-erd/
 │   ├── exp4-dfd/
