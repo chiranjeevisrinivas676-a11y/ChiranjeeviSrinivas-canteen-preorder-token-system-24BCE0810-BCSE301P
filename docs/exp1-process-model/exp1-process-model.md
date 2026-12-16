@@ -169,3 +169,39 @@ All datasets are validated automatically via `tests/validate_datasets.py` in Git
 | Scope creep from frequent feedback loops | Extra features (e.g., loyalty points or external wallet APIs) could delay core delivery | Freeze out-of-scope features in `Backlog` and enforce a Work-In-Progress limit of 2 active stories |
 | Test-first setup overhead slowing early UI spikes | Delayed visual prototype for user feedback | Use short UI prototyping spikes before writing full UI tests, while keeping strict TDD on backend order/token logic |
 | Duplicate checkout submissions during peak lunch load | Double orders or conflicting token numbers | Validate `idempotency_key` uniqueness and transactional token sequencing in automated tests (`validate_datasets.py` and Exp 9 JMeter load tests) |
+
+---
+
+## 9. Viva Questions and Answers
+
+**Q1. Why is the waterfall model a poor fit for most web applications today?**
+
+**Answer:** In waterfall, all requirements are fixed at the start and users see the product only at the end. Web applications change a lot after real users try them, so late changes in waterfall are slow and costly, and problems are found very late. For example, in my canteen system the staff may ask to change the order queue screen after the first trial, which waterfall cannot handle easily.
+
+**Q2. How does the V-Model link each development phase to a test level?**
+
+**Answer:** Each phase on the left side of the V has a matching test level on the right side. Requirements are checked by acceptance testing, system design by system testing, architecture (high-level) design by integration testing, and module (detailed) design by unit testing, with coding at the bottom of the V. The test plan for each level is written during its matching phase, so every requirement can be traced to a test.
+
+**Q3. What is the difference between incremental and iterative development?**
+
+**Answer:** Incremental development delivers the system in pieces, and each piece adds new finished features (for example, menu first, then payment, then tokens). Iterative development builds a rough version first and then improves the same features again and again in repeated cycles based on feedback. Agile methods like XP and Scrum use both: each iteration adds an increment and also improves earlier work.
+
+**Q4. Why is risk analysis central to the spiral model?**
+
+**Answer:** Every loop of the spiral starts by finding the biggest risks and reducing them (for example with a prototype or a quick test) before any engineering is done. The plan for the next loop depends on what risks are left, and the project can even be stopped if a risk is too high. So effort goes first to the parts most likely to fail. In my project, the main risks are payment failures and duplicate orders.
+
+**Q5. When should a prototype be thrown away rather than evolved?**
+
+**Answer:** A prototype should be thrown away when it was made quickly only to understand the requirements, for example a rough UI mock-up, with shortcuts, no tests, poor structure or the wrong technology. Building the real product on it would carry these weaknesses forward. It can be evolved only when it was built with proper design and quality and the requirements are mostly clear.
+
+**Q6. Name the three Scrum roles, the five events and the three artefacts.**
+
+**Answer:** Roles: Product Owner, Scrum Master and Developers. Events: the Sprint, Sprint Planning, Daily Scrum, Sprint Review and Sprint Retrospective. Artefacts: Product Backlog, Sprint Backlog and Increment.
+
+**Q7. Which XP practices support quality, and how?**
+
+**Answer:** Test-first development (TDD) means tests are written before code, so bugs are caught early and the tests protect against future breaks. Pair programming gives a constant code review. Continuous integration builds and tests every change, so errors are found the same day. Refactoring keeps the code clean, simple design avoids extra complexity, and small releases give fast user feedback. In my project I use TDD, CI with GitHub Actions and a self-review checklist in place of pair programming.
+
+**Q8. Can a team combine two process models? Give an example.**
+
+**Answer:** Yes. Real teams often mix models to cover each other's weak points. For example, CampusConnect uses Scrum with a one-week prototyping sprint (Sprint 0) to agree the UI first. My project uses XP engineering practices together with a Kanban board on GitHub Projects for visual flow and WIP limits. Banks often combine agile development with V-Model style traceability for regulators.
