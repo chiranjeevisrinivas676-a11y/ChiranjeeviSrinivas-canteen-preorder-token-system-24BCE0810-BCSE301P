@@ -190,14 +190,44 @@ ProjectLibre outputs: `projectlibre/exp2-schedule.pod` (baseline saved) and `pro
 
 I broke the system into 7 deliverables and 21 work packages and showed them in four views, all passing the 100% rule. COCOMO (3.1 KLOC) gives 7.87 PM, 5.48 months, 1.44 people and INR 393,651. PERT gives 297 hours (INR 97,588). After fixing the overload, the schedule runs from 14 Dec 2026 to 09 March 2027 (61.2 working days), with 17 work packages on the critical path and about a 91% chance of finishing before the Iteration 13 review.
 
-## 9. Repository Link and Tag for This Experiment
+## 9. Viva Questions and Answers
+
+**Q1. State the 100% rule. Why does it matter?**
+
+**Answer:** The 100% rule says a WBS must include all of the work in the project scope, and the child items of every box must add up to exactly the work of that box, nothing less and nothing more. It matters because if some work is missing, the estimate and schedule become too low, and if work is counted twice or extra work is added, the cost becomes too high. In my WBS, all four views contain the same 21 work packages exactly once.
+
+**Q2. What makes a good work package?**
+
+**Answer:** A good work package has one clear deliverable, one owner and a clear acceptance criterion. It is small enough to estimate well, usually 8 to 80 hours of work, and it can be scheduled and tracked on its own. For example, 3.3 Idempotent checkout guard has one owner, one deliverable (the checkout guard with tests), about 9.3 hours of effort and a testable check: a repeated click never creates a second order.
+
+**Q3. When would a geographic WBS be more useful than a product WBS?**
+
+**Answer:** A geographic WBS is more useful when the team works from different places, such as different cities, countries or time zones, or with an offshore team. It shows what each location is responsible for, which helps with handovers, communication and local costs. When the whole team sits in one place, a product WBS is usually better because it follows the system's parts.
+
+**Q4. What are the three modes of COCOMO and how do they differ?**
+
+**Answer:** Organic mode is for small teams working on familiar problems with flexible requirements (a = 2.4, b = 1.05, c = 2.5, d = 0.38). Semi-detached mode is for medium-sized projects with a mix of experienced and new people (a = 3.0, b = 1.12, c = 2.5, d = 0.35). Embedded mode is for projects with tight hardware, software or real-time limits (a = 3.6, b = 1.20, c = 2.5, d = 0.32). A higher exponent b means effort grows faster as the size grows. I used organic mode because my project is small and familiar.
+
+**Q5. Why does PERT weight the most likely value by 4?**
+
+**Answer:** PERT assumes task times follow a beta distribution, where the most likely value happens much more often than the best or worst case. Giving M a weight of 4 (out of a total of 6) keeps the expected time close to the most likely value, while still pulling it a little towards the optimistic or pessimistic side. For example, for 3.2 Payment, M is 5 days but Te is 5.5 days because the pessimistic value (10 days) is far away.
+
+**Q6. What is the critical path, and what happens if a task on it slips?**
+
+**Answer:** The critical path is the longest chain of dependent tasks from start to finish. Its tasks have zero float, and it decides the shortest possible project duration. If a task on it slips by some days, the whole project finish slips by the same number of days, unless the time is recovered by adding people or overlapping tasks. In my plan the critical path has 17 work packages and takes 61.17 working days, so if 3.2 Payment slips by one day, the finish moves from 9 March to 10 March.
+
+**Q7. What is the difference between effort and duration?**
+
+**Answer:** Effort is the amount of work needed, measured in person-hours or person-months. Duration is the calendar time from start to finish. Duration depends on how many people work and for how many hours a day. For example, 3.2 Payment has a duration of 5.5 working days, but since I work on it at 50% (4 hours a day), its effort is about 22 hours.
+
+## 10. Repository Link and Tag for This Experiment
 
 - Repository: https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P
 - Folder: `docs/exp2-wbs/`
 - Tag: `exp2-final`
 - Project board: https://github.com/users/chiranjeevisrinivas676-a11y/projects/2/views/1
 
-## 10. AI-Use Declaration
+## 11. AI-Use Declaration
 
 I used an AI assistant (Claude, Anthropic) to help with this experiment, including help in preparing draft material for the WBS, estimates and this record. I checked all the content, the calculations and the schedule in ProjectLibre, and I can explain every diagram and number in this record.
 
