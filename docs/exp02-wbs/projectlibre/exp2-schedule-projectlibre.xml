@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <Project xmlns="http://schemas.microsoft.com/project">
-<Name>Canteen Pre-order and Token System</Name><Title>Canteen Pre-order and Token System - Experiment 2 schedule</Title>
+<Name>Canteen Pre-order and Token System - Chiranjeevi Srinivas R (24BCE0810)</Name><Title>Canteen Pre-order and Token System - Experiment 2 schedule - Chiranjeevi Srinivas R (24BCE0810)</Title>
 <Author>Chiranjeevi Srinivas R (24BCE0810)</Author>
 <StartDate>2026-12-14T08:00:00</StartDate><FinishDate>2027-03-09T09:20:00</FinishDate>
 <ScheduleFromStart>1</ScheduleFromStart><CalendarUID>1</CalendarUID>
@@ -17,7 +17,7 @@
 <WeekDay><DayType>7</DayType><DayWorking>0</DayWorking></WeekDay>
 </WeekDays></Calendar></Calendars><Tasks>
 <Task>
-<UID>0</UID><ID>0</ID><Name>Canteen Pre-order and Token System</Name>
+<UID>0</UID><ID>0</ID><Name>Canteen Pre-order and Token System - Chiranjeevi Srinivas R (24BCE0810)</Name>
 <OutlineLevel>0</OutlineLevel>
 <Start>2026-12-14T08:00:00</Start><Finish>2027-03-09T09:20:00</Finish>
 <Summary>1</Summary><Milestone>0</Milestone>
@@ -516,7 +516,7 @@
 </Task>
 </Tasks><Resources>
 <Resource><UID>0</UID><ID>0</ID><Name>Unassigned</Name><Type>1</Type></Resource>
-<Resource><UID>1</UID><ID>1</ID><Name>Chiranjeevi Srinivas R</Name><Initials>CSR</Initials><Type>1</Type><MaxUnits>1.00</MaxUnits><StandardRate>328.95</StandardRate><StandardRateFormat>2</StandardRateFormat><CalendarUID>1</CalendarUID><Notes>All four course roles. Rate = INR 50,000 per person-month / 152 h.</Notes></Resource>
+<Resource><UID>1</UID><ID>1</ID><Name>Chiranjeevi Srinivas R (24BCE0810)</Name><Initials>CSR</Initials><Type>1</Type><MaxUnits>1.00</MaxUnits><StandardRate>328.95</StandardRate><StandardRateFormat>2</StandardRateFormat><CalendarUID>1</CalendarUID><Notes>All four course roles. Rate = INR 50,000 per person-month / 152 h.</Notes></Resource>
 </Resources><Assignments>
 <Assignment><UID>1</UID><TaskUID>2</TaskUID><ResourceUID>1</ResourceUID><Units>0.50</Units><Work>PT8H40M0S</Work><Start>2026-12-17T09:20:00</Start><Finish>2026-12-21T10:40:00</Finish></Assignment>
 <Assignment><UID>2</UID><TaskUID>3</TaskUID><ResourceUID>1</ResourceUID><Units>0.50</Units><Work>PT9H20M0S</Work><Start>2026-12-21T10:40:00</Start><Finish>2026-12-23T14:20:00</Finish></Assignment>
