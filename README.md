@@ -20,6 +20,13 @@ The Canteen Pre-order and Token System is a web-based ordering and counter queue
   2. Justified selection of Extreme Programming (XP) backed by a weighted scoring matrix in Excel (`docs/exp1-process-model/exp1-decision-matrix.xlsx`).
   3. Baseline datasets (`datasets/`) and an initial 12-story product backlog ready for iterative implementation.
 
+## Experiment 2: WBS and Estimation
+
+- **WBS:** 7 deliverables and 21 work packages in four views (product, process, geographic, role) – `docs/exp2-wbs/wbs/*.drawio`, all passing the 100% rule.
+- **Estimates:** Basic COCOMO for 3.1 KLOC = 7.87 person-months, 5.48 months, 1.44 people, INR 3.94 lakh; bottom-up PERT = 297 hours (INR 0.98 lakh) – `docs/exp2-wbs/exp2-estimation.xlsx`.
+- **Schedule:** 14 Dec 2026 – 9 Mar 2027 (61.2 working days) after levelling, 13 weekly iteration-review milestones, 17-package critical path – `docs/exp2-wbs/projectlibre/`.
+- **Report:** `docs/exp2-wbs/exp2-wbs-estimation.md` and `docs/exp2-wbs/exp2-lab-record.docx`.
+
 ## Repository Structure
 
 ```text
@@ -40,6 +47,14 @@ canteen-preorder-token-system/
 │   │   ├── exp1-lab-record.pdf
 │   │   └── screenshots/
 │   ├── exp2-wbs/
+│   │   ├── exp2-wbs-estimation.md
+│   │   ├── exp2-wbs-dictionary.md
+│   │   ├── exp2-estimation.xlsx
+│   │   ├── exp2-lab-record.docx
+│   │   ├── wbs/            (4 .drawio views + PNG)
+│   │   ├── projectlibre/   (.xml import, .pod, Gantt PDF)
+│   │   ├── figures/
+│   │   └── screenshots/
 │   ├── exp3-erd/
 │   ├── exp4-dfd/
 │   ├── exp5-behaviour/
