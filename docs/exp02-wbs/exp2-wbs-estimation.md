@@ -41,7 +41,7 @@ A **work breakdown structure** [3], [4] breaks the full project into smaller par
 5. Estimated the size as 3.1 KLOC and applied Basic COCOMO (organic).
 6. Gave O, M and P values for each work package and calculated Te, σ and effort in Excel.
 7. Opened the plan in ProjectLibre (start Mon 14 Dec 2026), indented the tasks as per the WBS, used Te as the duration and linked the tasks finish-to-start.
-8. Added 13 weekly review milestones (every Friday) and a final release milestone, and assigned myself at 50% to each package.
+8. Added 12 weekly review milestones (every Friday) and a final release milestone with the Iteration 13 review (12 Mar 2027) as its deadline, and assigned myself at 50% to each package.
 9. The resource histogram showed 150% load on working days 15 to 18, so I added the link 4.3 → 5.1 to fix it.
 10. Noted the critical path, saved the baseline, exported the Gantt chart as PDF and committed everything to `docs/exp02-wbs/`.
 
@@ -139,12 +139,12 @@ COCOMO gives about four times more effort than PERT, because its numbers come fr
 
 ### 6.6 Schedule (after levelling)
 
-Start Mon 14 Dec 2026; Mon–Fri calendar, 08:00–12:00 and 13:00–17:00, no holidays. Milestones M1–M13 every Friday (18 Dec 2026 – 12 Mar 2027) plus a final-release milestone.
+Start Mon 14 Dec 2026; Mon–Fri calendar, 08:00–12:00 and 13:00–17:00, no holidays. Milestones M1–M12 every Friday (18 Dec 2026 – 5 Mar 2027) plus a final-release milestone whose deadline is the Iteration 13 review (12 Mar 2027). 1.1 and 1.2 run at the start alongside 7.1 (ProjectLibre did not accept a 7.1 → 1.1 link).
 
 | ID | Predecessors | ES | EF | Float | Start | Finish |
 | --- | --- | ---: | ---: | ---: | --- | --- |
-| 1.1 | 7.1 | 3.17 | 5.33 | 5.00 | 17 Dec | 21 Dec |
-| 1.2 | 1.1 | 5.33 | 7.67 | 5.00 | 21 Dec | 23 Dec |
+| 1.1 | - | 0.00 | 2.17 | 8.17 | 14 Dec | 16 Dec |
+| 1.2 | 1.1 | 2.17 | 4.50 | 8.17 | 16 Dec | 18 Dec |
 | 2.1 | 1.2, 7.3 | 12.67 | 14.83 | 0.00 | 30 Dec | 01 Jan |
 | 2.2 | 2.1 | 14.83 | 18.17 | 0.00 | 01 Jan | 07 Jan |
 | 3.1 | 2.2 | 18.17 | 21.33 | 0.00 | 07 Jan | 12 Jan |
@@ -173,6 +173,8 @@ Start Mon 14 Dec 2026; Mon–Fri calendar, 08:00–12:00 and 13:00–17:00, no h
 ![Network diagram](figures/exp2-network-preview.png)
 ![Resource histogram](figures/exp2-resource-histogram-preview.png)
 
+**ProjectLibre check:** same dates and finish (9 Mar 2027, 61.17 days) as the Excel CPM; ProjectLibre shows 2.1 and 7.1–7.3 with 3.83 days of slack because of how it treats links between tasks under different summary tasks, but 2.1 ends exactly when critical task 2.2 starts, so the Excel CPM critical path is used.
+
 ProjectLibre outputs: `projectlibre/exp2-schedule.pod` (baseline saved) and `projectlibre/exp2-gantt.pdf`.
 
 ## 7. Consistency Check Against Earlier Experiments
@@ -181,7 +183,7 @@ ProjectLibre outputs: `projectlibre/exp2-schedule.pod` (baseline saved) and `pro
 | --- | --- | --- |
 | 4 actors incl. payment gateway | All have work packages; gateway = 3.2 | Consistent |
 | US-01 to US-12 | All mapped to 1.1–5.2 | Consistent |
-| XP, 1-week iterations [9] | Weekly review milestones M1–M13 | Consistent |
+| XP, 1-week iterations [9] | Weekly review milestones M1–M12 plus the Iteration 13 deadline | Consistent |
 | Four roles, one student | Same roles in role-based WBS (+ Developer) | Consistent |
 | WIP limit 2 stories | Max two 50% packages at once | Consistent |
 | Iterations "aligned with Exp 1–10" | The estimates need 13 iterations; lab work stays in iterations 1 to 10 and 11 to 13 finish the coding | Updated |

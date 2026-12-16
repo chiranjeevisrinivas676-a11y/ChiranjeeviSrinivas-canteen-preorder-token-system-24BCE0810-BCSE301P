@@ -28,7 +28,7 @@
 <UID>1</UID><ID>1</ID><Name>1 User access</Name>
 <WBS>1</WBS><OutlineNumber>1</OutlineNumber>
 <OutlineLevel>1</OutlineLevel>
-<Start>2026-12-17T09:20:00</Start><Finish>2026-12-23T14:20:00</Finish>
+<Start>2026-12-14T08:00:00</Start><Finish>2026-12-18T12:00:00</Finish>
 <Summary>1</Summary><Milestone>0</Milestone>
 <Critical>0</Critical>
 <ConstraintType>0</ConstraintType>
@@ -37,20 +37,19 @@
 <UID>2</UID><ID>2</ID><Name>1.1 Registration-number login and sessions</Name>
 <WBS>1.1</WBS><OutlineNumber>1.1</OutlineNumber>
 <OutlineLevel>2</OutlineLevel>
-<Start>2026-12-17T09:20:00</Start><Finish>2026-12-21T10:40:00</Finish>
+<Start>2026-12-14T08:00:00</Start><Finish>2026-12-16T09:20:00</Finish>
 <Duration>PT17H20M0S</Duration><DurationFormat>7</DurationFormat><Type>1</Type>
 <Work>PT8H40M0S</Work>
 <Summary>0</Summary><Milestone>0</Milestone>
 <Critical>0</Critical>
 <ConstraintType>0</ConstraintType>
 <Notes>O=1 M=2 P=4 d; Te=(O+4M+P)/6. Owner role: Developer. Location: Chennai.</Notes>
-<PredecessorLink><PredecessorUID>24</PredecessorUID><Type>1</Type><CrossProject>0</CrossProject><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
 </Task>
 <Task>
 <UID>3</UID><ID>3</ID><Name>1.2 Role-based access control</Name>
 <WBS>1.2</WBS><OutlineNumber>1.2</OutlineNumber>
 <OutlineLevel>2</OutlineLevel>
-<Start>2026-12-21T10:40:00</Start><Finish>2026-12-23T14:20:00</Finish>
+<Start>2026-12-16T09:20:00</Start><Finish>2026-12-18T12:00:00</Finish>
 <Duration>PT18H40M0S</Duration><DurationFormat>7</DurationFormat><Type>1</Type>
 <Work>PT9H20M0S</Work>
 <Summary>0</Summary><Milestone>0</Milestone>
@@ -368,7 +367,7 @@
 <UID>29</UID><ID>29</ID><Name>8 Milestones (iteration reviews)</Name>
 <WBS>8</WBS><OutlineNumber>8</OutlineNumber>
 <OutlineLevel>1</OutlineLevel>
-<Start>2026-12-18T17:00:00</Start><Finish>2027-03-12T17:00:00</Finish>
+<Start>2026-12-18T17:00:00</Start><Finish>2027-03-05T17:00:00</Finish>
 <Summary>1</Summary><Milestone>0</Milestone>
 <Critical>0</Critical>
 <ConstraintType>0</ConstraintType>
@@ -494,32 +493,23 @@
 <ConstraintType>4</ConstraintType><ConstraintDate>2027-03-05T17:00:00</ConstraintDate>
 </Task>
 <Task>
-<UID>42</UID><ID>42</ID><Name>M13 Iteration 13 review</Name>
+<UID>42</UID><ID>42</ID><Name>Project complete (final release)</Name>
 <WBS>8.13</WBS><OutlineNumber>8.13</OutlineNumber>
-<OutlineLevel>2</OutlineLevel>
-<Start>2027-03-12T17:00:00</Start><Finish>2027-03-12T17:00:00</Finish>
-<Duration>PT0H0M0S</Duration><DurationFormat>7</DurationFormat>
-<Summary>0</Summary><Milestone>1</Milestone>
-<Critical>0</Critical>
-<ConstraintType>4</ConstraintType><ConstraintDate>2027-03-12T17:00:00</ConstraintDate>
-</Task>
-<Task>
-<UID>43</UID><ID>43</ID><Name>Project complete (final release)</Name>
-<WBS>8.14</WBS><OutlineNumber>8.14</OutlineNumber>
 <OutlineLevel>2</OutlineLevel>
 <Start>2027-03-09T09:20:00</Start><Finish>2027-03-09T09:20:00</Finish>
 <Duration>PT0H0M0S</Duration><DurationFormat>7</DurationFormat>
 <Summary>0</Summary><Milestone>1</Milestone>
 <Critical>0</Critical>
 <ConstraintType>0</ConstraintType>
+<Deadline>2027-03-12T17:00:00</Deadline>
 <PredecessorLink><PredecessorUID>28</PredecessorUID><Type>1</Type><CrossProject>0</CrossProject><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
 </Task>
 </Tasks><Resources>
 <Resource><UID>0</UID><ID>0</ID><Name>Unassigned</Name><Type>1</Type></Resource>
 <Resource><UID>1</UID><ID>1</ID><Name>Chiranjeevi Srinivas R (24BCE0810)</Name><Initials>CSR</Initials><Type>1</Type><MaxUnits>1.00</MaxUnits><StandardRate>328.95</StandardRate><StandardRateFormat>2</StandardRateFormat><CalendarUID>1</CalendarUID><Notes>All four course roles. Rate = INR 50,000 per person-month / 152 h.</Notes></Resource>
 </Resources><Assignments>
-<Assignment><UID>1</UID><TaskUID>2</TaskUID><ResourceUID>1</ResourceUID><Units>0.50</Units><Work>PT8H40M0S</Work><Start>2026-12-17T09:20:00</Start><Finish>2026-12-21T10:40:00</Finish></Assignment>
-<Assignment><UID>2</UID><TaskUID>3</TaskUID><ResourceUID>1</ResourceUID><Units>0.50</Units><Work>PT9H20M0S</Work><Start>2026-12-21T10:40:00</Start><Finish>2026-12-23T14:20:00</Finish></Assignment>
+<Assignment><UID>1</UID><TaskUID>2</TaskUID><ResourceUID>1</ResourceUID><Units>0.50</Units><Work>PT8H40M0S</Work><Start>2026-12-14T08:00:00</Start><Finish>2026-12-16T09:20:00</Finish></Assignment>
+<Assignment><UID>2</UID><TaskUID>3</TaskUID><ResourceUID>1</ResourceUID><Units>0.50</Units><Work>PT9H20M0S</Work><Start>2026-12-16T09:20:00</Start><Finish>2026-12-18T12:00:00</Finish></Assignment>
 <Assignment><UID>3</UID><TaskUID>5</TaskUID><ResourceUID>1</ResourceUID><Units>0.50</Units><Work>PT8H40M0S</Work><Start>2026-12-30T14:20:00</Start><Finish>2027-01-01T15:40:00</Finish></Assignment>
 <Assignment><UID>4</UID><TaskUID>6</TaskUID><ResourceUID>1</ResourceUID><Units>0.50</Units><Work>PT13H20M0S</Work><Start>2027-01-01T15:40:00</Start><Finish>2027-01-07T09:20:00</Finish></Assignment>
 <Assignment><UID>5</UID><TaskUID>8</TaskUID><ResourceUID>1</ResourceUID><Units>0.50</Units><Work>PT12H40M0S</Work><Start>2027-01-07T09:20:00</Start><Finish>2027-01-12T10:40:00</Finish></Assignment>
