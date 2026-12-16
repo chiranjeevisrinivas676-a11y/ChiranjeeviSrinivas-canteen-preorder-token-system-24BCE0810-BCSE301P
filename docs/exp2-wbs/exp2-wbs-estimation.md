@@ -222,10 +222,18 @@ I broke the system into 7 deliverables and 21 work packages and showed them in f
 
 ## 10. Repository Link and Tag for This Experiment
 
-- Repository: https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P
-- Folder: `docs/exp2-wbs/`
-- Tag: `exp2-final`
-- Project board: https://github.com/users/chiranjeevisrinivas676-a11y/projects/2/views/1
+- **Repository:** https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P
+- **Report file:** https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P/blob/exp2-final/docs/exp2-wbs/exp2-wbs-estimation.md
+- **Lab record:** https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P/blob/exp2-final/docs/exp2-wbs/exp2-lab-record.docx
+- **Tag:** exp2-final (https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P/tree/exp2-final)
+- **Experiment folder:** https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P/tree/exp2-final/docs/exp2-wbs
+- **WBS views (draw.io):** https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P/tree/exp2-final/docs/exp2-wbs/wbs
+- **WBS dictionary:** https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P/blob/exp2-final/docs/exp2-wbs/exp2-wbs-dictionary.md
+- **Estimation workbook:** https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P/blob/exp2-final/docs/exp2-wbs/exp2-estimation.xlsx
+- **ProjectLibre plan:** https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P/tree/exp2-final/docs/exp2-wbs/projectlibre
+- **Project board:** https://github.com/users/chiranjeevisrinivas676-a11y/projects/2/views/1
+- **Issues backlog:** https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P/issues?q=is%3Aissue
+- **Experiment 2 deliverables:** https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P/issues/16, https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P/issues/17, https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P/issues/18
 
 ## 11. AI-Use Declaration
 
