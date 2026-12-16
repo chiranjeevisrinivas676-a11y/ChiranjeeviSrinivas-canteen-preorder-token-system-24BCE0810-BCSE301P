@@ -24,7 +24,7 @@ The Canteen Pre-order and Token System is a web-based ordering and counter queue
 
 - **WBS:** 7 deliverables and 21 work packages in four views (product, process, geographic, role) – `docs/exp02-wbs/wbs/*.drawio`, all passing the 100% rule.
 - **Estimates:** Basic COCOMO for 3.1 KLOC = 7.87 person-months, 5.48 months, 1.44 people, INR 3.94 lakh; bottom-up PERT = 297 hours (INR 0.98 lakh) – `docs/exp02-wbs/exp2-estimation.xlsx`.
-- **Schedule:** 14 Dec 2026 – 9 Mar 2027 (61.2 working days) after levelling, 13 weekly iteration-review milestones, 17-package critical path – `docs/exp02-wbs/projectlibre/`.
+- **Schedule:** 14 Dec 2026 – 9 Mar 2027 (61.2 working days) after levelling, 12 weekly iteration-review milestones plus the Iteration 13 review as the deadline, 17-package critical path; ProjectLibre `.pod`, Gantt PDF and screenshots included; tag `exp2-final` – `docs/exp02-wbs/projectlibre/`.
 - **Report:** `docs/exp02-wbs/exp2-wbs-estimation.md` and `docs/exp02-wbs/exp2-lab-record.docx`.
 
 ## Repository Structure
