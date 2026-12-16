@@ -43,7 +43,7 @@ A **work breakdown structure** [3], [4] breaks the full project into smaller par
 7. Opened the plan in ProjectLibre (start Mon 14 Dec 2026), indented the tasks as per the WBS, used Te as the duration and linked the tasks finish-to-start.
 8. Added 13 weekly review milestones (every Friday) and a final release milestone, and assigned myself at 50% to each package.
 9. The resource histogram showed 150% load on working days 15 to 18, so I added the link 4.3 → 5.1 to fix it.
-10. Noted the critical path, saved the baseline, exported the Gantt chart as PDF and committed everything to `docs/exp2-wbs/`.
+10. Noted the critical path, saved the baseline, exported the Gantt chart as PDF and committed everything to `docs/exp02-wbs/`.
 
 **Deviations:** This is an individual project, so I hold all five roles. The geographic view assumes I work from Vellore campus and Chennai, plus cloud services. ProjectLibre does not level resources automatically, so I did it by hand with one extra link. I work on each package at 50%, so one coding task and one design or documentation task can run together.
 
@@ -83,9 +83,9 @@ A **work breakdown structure** [3], [4] breaks the full project into smaller par
 | 6.3 | **Peak-hour load testing** – JMeter load test simulating lunch-hour checkout bursts against the deployed build. | JMeter .jmx plan and load-test report | Quality lead | No duplicate orders or tokens at 100 concurrent checkouts; results recorded. |
 | 6.4 | **Cloud deployment and release build** – Deploy the integrated build to a free cloud host with environment configuration. | Public demo URL and deployment notes in README | Repository owner | The deployed build passes a smoke test of the ordering flow. |
 | 7.1 | **Requirements and backlog refinement** – User stories US-01 to US-12 with acceptance criteria, priorities and story points. | Product backlog on GitHub Projects and user_stories_backlog.csv | Product owner | Every story has an actor, priority, points and a testable acceptance criterion. |
-| 7.2 | **WBS, estimation and schedule** – Four WBS views, WBS dictionary, COCOMO and PERT estimates and the ProjectLibre plan. | docs/exp2-wbs/ (draw.io views, workbook, .pod, Gantt PDF) | Repository owner | WBS passes the 100% rule; plan has dependencies, milestones and a baseline. |
-| 7.3 | **Data and behaviour models** – ER diagram and schema, context and level-1/2 DFDs, order and payment state and activity diagrams. | docs/exp3-erd/, docs/exp4-dfd/, docs/exp5-behaviour/ | Architect | Models are consistent with the backlog and with each other (quality-lead review). |
-| 7.4 | **UML and architecture models** – Use-case, class, sequence and collaboration diagrams plus component and deployment views. | docs/exp6-usecase-class/, docs/exp7-interaction/, docs/exp8-architecture/ | Architect | Every use case traces to a story; classes match the Exp 3 schema. |
+| 7.2 | **WBS, estimation and schedule** – Four WBS views, WBS dictionary, COCOMO and PERT estimates and the ProjectLibre plan. | docs/exp02-wbs/ (draw.io views, workbook, .pod, Gantt PDF) | Repository owner | WBS passes the 100% rule; plan has dependencies, milestones and a baseline. |
+| 7.3 | **Data and behaviour models** – ER diagram and schema, context and level-1/2 DFDs, order and payment state and activity diagrams. | docs/exp03-erd/, docs/exp04-dfd/, docs/exp05-behaviour/ | Architect | Models are consistent with the backlog and with each other (quality-lead review). |
+| 7.4 | **UML and architecture models** – Use-case, class, sequence and collaboration diagrams plus component and deployment views. | docs/exp06-usecase-class/, docs/exp07-interaction/, docs/exp08-architecture/ | Architect | Every use case traces to a story; classes match the Exp 3 schema. |
 | 7.5 | **Lab records, reviews and final release** – Weekly lab records, viva preparation, final demo and tagged release. | Lab records in docs/, tags exp*-final | Product owner | Every experiment has a record, a tag and a passing CI run. |
 
 ### 6.3 Basic COCOMO (organic)
@@ -223,14 +223,14 @@ I broke the system into 7 deliverables and 21 work packages and showed them in f
 ## 10. Repository Link and Tag for This Experiment
 
 - **Repository:** https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P
-- **Report file:** https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P/blob/exp2-final/docs/exp2-wbs/exp2-wbs-estimation.md
-- **Lab record:** https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P/blob/exp2-final/docs/exp2-wbs/exp2-lab-record.docx
+- **Report file:** https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P/blob/exp2-final/docs/exp02-wbs/exp2-wbs-estimation.md
+- **Lab record:** https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P/blob/exp2-final/docs/exp02-wbs/exp2-lab-record.docx
 - **Tag:** exp2-final (https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P/tree/exp2-final)
-- **Experiment folder:** https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P/tree/exp2-final/docs/exp2-wbs
-- **WBS views (draw.io):** https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P/tree/exp2-final/docs/exp2-wbs/wbs
-- **WBS dictionary:** https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P/blob/exp2-final/docs/exp2-wbs/exp2-wbs-dictionary.md
-- **Estimation workbook:** https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P/blob/exp2-final/docs/exp2-wbs/exp2-estimation.xlsx
-- **ProjectLibre plan:** https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P/tree/exp2-final/docs/exp2-wbs/projectlibre
+- **Experiment folder:** https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P/tree/exp2-final/docs/exp02-wbs
+- **WBS views (draw.io):** https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P/tree/exp2-final/docs/exp02-wbs/wbs
+- **WBS dictionary:** https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P/blob/exp2-final/docs/exp02-wbs/exp2-wbs-dictionary.md
+- **Estimation workbook:** https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P/blob/exp2-final/docs/exp02-wbs/exp2-estimation.xlsx
+- **ProjectLibre plan:** https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P/tree/exp2-final/docs/exp02-wbs/projectlibre
 - **Project board:** https://github.com/users/chiranjeevisrinivas676-a11y/projects/2/views/1
 - **Issues backlog:** https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P/issues?q=is%3Aissue
 - **Experiment 2 deliverables:** https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P/issues/16, https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P/issues/17, https://github.com/chiranjeevisrinivas676-a11y/ChiranjeeviSrinivas-canteen-preorder-token-system-24BCE0810-BCSE301P/issues/18
