@@ -205,3 +205,7 @@ All datasets are validated automatically via `tests/validate_datasets.py` in Git
 **Q8. Can a team combine two process models? Give an example.**
 
 **Answer:** Yes. Real teams often mix models to cover each other's weak points. For example, CampusConnect uses Scrum with a one-week prototyping sprint (Sprint 0) to agree the UI first. My project uses XP engineering practices together with a Kanban board on GitHub Projects for visual flow and WIP limits. Banks often combine agile development with V-Model style traceability for regulators.
+
+## 10. AI-Use Declaration
+
+I used an AI assistant (Claude, Anthropic) to help with this experiment, including help in preparing draft material for the process-model analysis, decision matrix and this record. I checked all the content and the calculations, and I can explain every model, score and decision in this record.
