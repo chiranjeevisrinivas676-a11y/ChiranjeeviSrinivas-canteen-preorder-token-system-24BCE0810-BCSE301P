@@ -208,4 +208,4 @@ All datasets are validated automatically via `tests/validate_datasets.py` in Git
 
 ## 10. AI-Use Declaration
 
-I used an AI assistant (Claude, Anthropic) to help with this experiment, including help in preparing draft material. I reviewed and checked all the content, and I can explain everything in this record.
+I used an AI assistant (Claude, Anthropic) to help with this experiment, including help in preparing draft material. It was mainly used to understand the process models better and to arrange this record in the required format. I reviewed and checked all the content, including the decision-matrix scores and the choice of process model, before submitting it. I take responsibility for this record, and I can explain everything in it.
