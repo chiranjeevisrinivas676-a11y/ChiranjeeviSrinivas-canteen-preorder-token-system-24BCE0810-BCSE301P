@@ -208,13 +208,4 @@ All datasets are validated automatically via `tests/validate_datasets.py` in Git
 
 ## 10. AI-Use Declaration
 
-I used Claude, an AI assistant made by Anthropic, as a support tool during this experiment. It was used in the following ways:
-
-- Understanding the topic: explaining the process models (Waterfall, V-Model, Incremental, Spiral, RUP, Scrum, Kanban and XP) and how they compare.
-- Preparing draft material: the project characteristics, the weighted decision matrix, the justification for the selected model, the tailoring of XP (iteration length, ceremonies, artefacts and tools) and the risks with their mitigations.
-- Viva preparation: drafting answers to the viva questions given in the lab sheet.
-- Formatting: arranging this lab record and the Markdown report in the required format.
-
-I did not use the AI output without checking it. I reviewed all of the draft material, checked the weights, scores and weighted totals in the decision matrix, made sure the selected model fits my own project (an individual project with peak-hour load, simulated payments and token generation), and corrected the content where it did not match my understanding.
-
-I take full responsibility for the content of this record, and I can explain every model, score and decision in it.
+I used an AI assistant (Claude, Anthropic) to help with this experiment, including help in preparing draft material. I reviewed and checked all the content, and I can explain everything in this record.
